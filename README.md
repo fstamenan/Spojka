@@ -1,6 +1,6 @@
 # SPojka - Gamified High School Social Platform
 
-[aureliabutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https%3A%2F%2Fgithub.com%2Ffstamenan%2FSpojka)
 
 SPojka is a gamified, mobile-first social platform designed specifically for high school students. It functions as a class-based "Reddit" where students engage through posts, comments, and teacher-led quizzes to earn XP. This XP drives the evolution of a personal mascot through three distinct stages: **Egg** (0-100 XP), **Little Cat** (101-500 XP), and **Big Cat** (501+ XP). Classes compete on a school-wide leaderboard, ranked by their normalized average XP (Total Class XP ÷ Student Count).
 
@@ -79,7 +79,7 @@ bun run deploy
 
 For a seamless one-click deployment experience to your Cloudflare account, use the button below:
 
-[aureliabutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https%3A%2F%2Fgithub.com%2Ffstamenan%2FSpojka)
 
 ## ⚖️ XP Rules (Hardcoded)
 
